@@ -83,6 +83,7 @@ class Demo{
 						System.out.println("Annual bonus : "+bonus);
 					}
 					break;
+					
 			case 3:	System.out.println("-------------------------------------------------------");
 					System.out.println("|               Calculate Loan amount                 |");
 					System.out.println("-------------------------------------------------------\n");
@@ -110,6 +111,8 @@ class Demo{
 						}else{
 						
 						}
+					}else{
+						System.out.println("\t You can not get a loan because your salary lessthan Rs.50 000...");
 					}
 					break;
 					
