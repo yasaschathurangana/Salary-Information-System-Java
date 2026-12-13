@@ -83,6 +83,38 @@ class Demo{
 						System.out.println("Annual bonus : "+bonus);
 					}
 					break;
-				}		
+			case 3:	System.out.println("-------------------------------------------------------");
+					System.out.println("|               Calculate Loan amount                 |");
+					System.out.println("-------------------------------------------------------\n");
+					
+					System.out.print("Input Employee name   - ");
+					name=input.next();
+					System.out.print("Input Employee Salary - ");
+					salary=input.nextDouble();
+					
+					int monthlyInst=(int)(salary*60/100);
+					double r = 15.0 / 100.0;
+					double monthlyInt = r / 12;
+					
+					if (salary >= 50000) {
+						System.out.print("Enter number of year : ");
+						int year = input.nextInt();
+						
+						if (year <= 5) {
+							int n=year*12;
+							double x=Math.pow((1+r/12),n);
+							int loanAmount=(int)(monthlyInst*((1-(1/x))/monthlyInt));
+							loanAmount =loanAmount/1000*1000;
+							
+							System.out.println("\nYou can get Loan Amount : " +loanAmount);
+						}else{
+						
+						}
+					}
+					break;
+					
+			default:
+					System.out.println("Icorrect Option.........");
+		}
 	}
 }
