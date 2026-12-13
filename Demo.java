@@ -17,6 +17,7 @@ class Demo{
 		String name;
 		double salary;
 		double iTax;
+		double bonus;
 		
 		switch(option){
 			case 1:	System.out.println("-------------------------------------------------------");
@@ -51,6 +52,37 @@ class Demo{
 						}
 						System.out.println("\nYou have to pay Income tax per month : "+iTax);
 					break;
-				}
+					
+			case 2:	System.out.println("-------------------------------------------------------");
+					System.out.println("|               Calculate Annual Bonus                |");
+					System.out.println("-------------------------------------------------------\n");
+					
+					System.out.print("Input Employee name   - ");
+					name=input.next();
+					System.out.print("Input Employee Salary - ");
+					salary=input.nextDouble();
+					System.out.println();
+					
+					if(salary<100000){
+						System.out.println("Annual bonus : "+5000);
+						
+					}else if(salary<200000){
+						bonus=salary*0.1;
+						System.out.println("Annual bonus : "+bonus);
+						
+					}else if(salary<300000){
+						bonus=salary*0.15;
+						System.out.println("Annual bonus : "+bonus);
+						
+					}else if(salary<=400000){
+						bonus=salary*0.2;
+						System.out.println("Annual bonus : "+bonus);
+						
+					}else{
+						bonus=salary*0.35;
+						System.out.println("Annual bonus : "+bonus);
+					}
+					break;
+				}		
 	}
 }
